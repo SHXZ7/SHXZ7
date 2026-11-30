@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Mohammed%20Shaaz&fontSize=42&fontColor=fff&fontAlignY=60&desc=AI%20Engineer%20%7C%20Data%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=80&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Mohammed%20Shaaz&fontSize=42&fontColor=fff&fontAlignY=60&desc=Applied%20AI%20Engineer%20%7C%20AI%20Evaluation%20%7C%20Full-Stack%20Developer&descAlignY=80&animation=fadeIn" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+AI-native+products+%F0%9F%A4%96;RAG+Pipelines+%7C+Agentic+Systems;Full-Stack+%7C+FastAPI+%7C+Next.js;3rd+Year+ECE+%40+Christ+College" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Member+of+Technical+Team+%40+Caudal+AI+%F0%9F%A4%96;Evaluating+AI+Agents+%7C+Terminal-Bench;RAG+%7C+Agentic+Systems+%7C+Full-Stack;Final-Year+ECE+%40+Christ+College" alt="Typing SVG" />
   </a>
 </div>
 
@@ -21,12 +21,12 @@
 
 ## 👨‍💻 About Me
 
-I'm a **4rd-year ECE student** building at the intersection of **AI engineering**, **data pipelines**, and **full-stack development**.
+I'm a **final-year ECE student** (2027 batch) who builds AI products end to end: the model, the backend and the interface people use.
 
-- 🔭 Currently building **[AutoFlow](https://github.com/SHXZ7/autoflow)** — a visual AI-native workflow automation platform
-- 🧪 Also working on **[MedPrompt+](https://github.com/SHXZ7/medprompt)** — a RAG-based multimodal health assistant
-- 🎯 Targeting **Applied AI Engineer** and **Data Engineer** roles (US Remote / UAE / India)
-- 🏆 **2× Hackathon Winner**
+- 🧪 **Member of the Technical Team at [Caudal AI](https://www.linkedin.com/company/caudal-ai/)**, promoted from AI Evaluation Intern. I create and harden Terminal-Bench tasks that test how well AI agents handle real scientific workflows
+- 🔭 Building **[AutoFlow](https://github.com/SHXZ7/autofloww)**, a visual AI-native workflow automation platform
+- 🏆 **2× Hackathon Winner** (Qbit, HackQuest) · Top 2 in my class rank for two semesters
+- 🎯 Looking for **Applied AI, AI Evaluation and Full-Stack Engineer** roles (India / Remote)
 - 📫 Reach me at **shaazney123@gmail.com**
 
 ---
@@ -70,9 +70,9 @@ I'm a **4rd-year ECE student** building at the intersection of **AI engineering*
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/SHXZ7/autoflow">AutoFlow</a></h3>
+      <h3>⚙️ <a href="https://github.com/SHXZ7/autofloww">AutoFlow</a></h3>
       <p><strong>Visual AI-Native Workflow Automation</strong></p>
-      <p>Drag-and-drop SaaS platform — think Zapier meets n8n, powered by GPT, Claude, Llama & Gemini.</p>
+      <p>Drag-and-drop SaaS platform, like Zapier meets n8n, powered by GPT, Claude, Llama & Gemini.</p>
       <ul>
         <li>NL → workflow generation via Groq LLM</li>
         <li>Twilio SMS, webhooks, scheduling nodes</li>
@@ -84,6 +84,23 @@ I'm a **4rd-year ECE student** building at the intersection of **AI engineering*
         <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white" />
       </p>
     </td>
+    <td width="50%" valign="top">
+      <h3>🔬 LLM Evaluation Platform</h3>
+      <p><strong>Continuous LLM Classifier Quality Monitor</strong></p>
+      <p>Evaluates LLM classifier performance against a golden dataset, detects accuracy drift and alerts on regressions before they hit production.</p>
+      <ul>
+        <li>Runs prompt versions against 100+ labeled historical cases</li>
+        <li>Category-level accuracy breakdown & drift detection</li>
+        <li>Slack alerts with full HTML regression reports</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" />
+        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🩺 <a href="https://github.com/SHXZ7/medprompt">MedPrompt+</a></h3>
       <p><strong>RAG-Based AI Health Assistant</strong></p>
@@ -99,27 +116,10 @@ I'm a **4rd-year ECE student** building at the intersection of **AI engineering*
         <img src="https://img.shields.io/badge/FAISS-blue?style=flat-square" />
       </p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔬 LLM Evaluation Platform</h3>
-      <p><strong>Continuous LLM Classifier Quality Monitor</strong></p>
-      <p>Evaluates LLM classifier performance against a golden dataset — detects accuracy drift and alerts on regressions before they hit production.</p>
-      <ul>
-        <li>Runs prompt versions against 100+ labeled historical cases</li>
-        <li>Category-level accuracy breakdown & drift detection</li>
-        <li>Slack alerts with full HTML regression reports</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" />
-      </p>
-    </td>
     <td width="50%" valign="top">
       <h3>🔧 MotorGuard</h3>
       <p><strong>IoT + AI Predictive Maintenance for Electric Motors</strong></p>
-      <p>End-to-end predictive maintenance platform — ESP32 sensing, real-time telemetry, ML fault classification, and a live Next.js dashboard.</p>
+      <p>End-to-end predictive maintenance platform: ESP32 sensing, real-time telemetry, ML fault classification, and a live Next.js dashboard.</p>
       <ul>
         <li>Random Forest fault prediction + rule-based fallback</li>
         <li>RUL (Remaining Useful Life) estimation</li>
@@ -141,7 +141,8 @@ I'm a **4rd-year ECE student** building at the intersection of **AI engineering*
 
 | Role | Company | Period | Highlight |
 |------|---------|--------|-----------|
-  | SoftWare Developer Intern | **Modelsuite** | Jun – Sep 2026 | Built AI-powered Management software for remote agencies with MERN and a python automation platform |
+| Member of Technical Team *(promoted from AI Evaluation Intern)* | **Caudal AI** | Jul 2026 – Present | Create and harden Terminal-Bench tasks (40+) that test AI agents on real scientific workflows; work on TB 4.0 task creation and support teammates in building tasks |
+| Software Developer Intern | **ModelSuite.ai** | May – Aug 2026 | Built AI-powered management software for remote agencies with MERN and a Python automation platform |
 | Data Engineer Intern | **Springer Capital** | Jan – Apr 2026 | Built Python data pipelines for financial datasets; ETL workflows; Power BI portfolio dashboards |
 | Data Analytics Intern | **Infosys Springboard** | Oct – Dec 2025 | Analyzed 6.7M+ flight records; engineered 13+ features uncovering weather (35%) & carrier (40%) delay drivers |
 | Data Analytics & ML Intern | **Shell × AICTE** | May – Jun 2025 | EDA + ML modeling on carbon-emission datasets; Power BI sustainability dashboards |
@@ -150,20 +151,21 @@ I'm a **4rd-year ECE student** building at the intersection of **AI engineering*
 
 ## 🎓 Education & Certifications
 
-**B.E. Electronics & Communication Engineering** — Christ College of Engineering *(2023–2027)*
-Minor in Machine Learning · CGPA: **8.2 / 10**
+**B.E. Electronics & Communication Engineering**, Christ College of Engineering *(2023–2027)*
+Minor in Machine Learning · CGPA: **8.06 / 10**
 
 <details>
 <summary>📜 View Certifications</summary>
 <br/>
 
-- **Generative AI** — Microsoft & LinkedIn
-- **Data Analysis with Python** — IBM
-- **Data Science for Engineers (Elite)** — NPTEL
-- **Python Essentials** — Cisco
-- **Master Data Analysis (Python, SQL, Power BI, AWS)** — Udemy
-- **Full Stack Development Bootcamp** — Dev Town
-- **Data Science Bootcamp** — GeeksforGeeks
+- **Generative AI Engineering** (IBM)
+- **Generative AI** (Microsoft & LinkedIn)
+- **Data Analysis with Python** (IBM)
+- **Data Science for Engineers, Elite** (NPTEL)
+- **Python Essentials** (Cisco)
+- **Master Data Analysis (Python, SQL, Power BI, AWS)** (Udemy)
+- **Full Stack Development Bootcamp** (Dev Town)
+- **Data Science Bootcamp** (GeeksforGeeks)
 
 </details>
 
@@ -178,15 +180,15 @@ Minor in Machine Learning · CGPA: **8.2 / 10**
 <br/>
 
 <div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHXZ7&theme=tokyonight" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHXZ7&theme=tokyonight" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SHXZ7&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHXZ7&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHXZ7&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SHXZ7&theme=tokyonight" />
 </div>
 
 ---
 
 <div align="center">
-  <i>Open to collaborations on AI systems, data engineering, and full-stack projects.</i>
+  <i>Open to collaborations on AI systems, evaluation and full-stack projects.</i>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 </div>
